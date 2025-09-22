@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "NicheCrate",
+    "subtitle": "Built with Zara",
+    "description": "NicheCrate is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app",
+    "splashImageUrl": "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app/image.png",
+    "tagline": "NicheCrate",
+    "screenshotUrls": [
+      "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app/screenshot.png",
+      "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://d46c8f73104346dca0c1e7e19206ae0b-3sfg.vercel.app/api/webhook"
+  }
+}

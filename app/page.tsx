@@ -1,6 +1,5 @@
 'use client';
 
-import { useMiniKit } from '@coinbase/minikit';
 import { useEffect, useState } from 'react';
 import { FrameContainer } from '../components/ui/FrameContainer';
 import { Button } from '../components/ui/Button';
@@ -50,14 +49,16 @@ const SAMPLE_BOXES: NicheBox[] = [
   }
 ];
 
+export const dynamic = 'force-dynamic';
+
 export default function HomePage() {
-  const { user, context } = useMiniKit();
   const [selectedBox, setSelectedBox] = useState<NicheBox | null>(null);
   const [subscriptionStatus, setSubscriptionStatus] = useState<'none' | 'active' | 'paused'>('none');
   const [isLoading, setIsLoading] = useState(false);
 
-  const displayName = context?.user?.displayName || user?.displayName || 'Friend';
-  const avatar = context?.user?.pfpUrl || user?.pfpUrl;
+  const displayName = 'Friend';
+  const avatar = undefined;
+  const isConnected = false;
 
   const handleSubscribe = async (box: NicheBox) => {
     setIsLoading(true);
@@ -98,7 +99,7 @@ export default function HomePage() {
         </div>
 
         {/* User Profile Section */}
-        {(user || context?.user) && (
+        {isConnected && (
           <Card className="p-4">
             <div className="flex items-center space-x-3">
               <ProfileAvatar 
@@ -233,10 +234,10 @@ export default function HomePage() {
         </Card>
 
         {/* CTA Section */}
-        {subscriptionStatus === 'none' && !user && !context?.user && (
+        {subscriptionStatus === 'none' && !isConnected && (
           <div className="text-center space-y-4">
             <Button variant="primary" size="lg" className="w-full">
-              Get Started
+              Connect Wallet
             </Button>
             <p className="text-sm text-text-secondary">
               Connect your wallet to begin your curated journey
